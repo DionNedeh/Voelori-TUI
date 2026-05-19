@@ -1,0 +1,12 @@
+textual
+llama-cpp-python
+pymupdf
+pypdf
+python-docx
+faster-whisper
+sounddevice
+soundfile
+numpy
+pillow
+beautifulsoup4
+psutil

@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+data/
+tui_data/
+release/
+build/
+dist/
+.pytest_cache/
